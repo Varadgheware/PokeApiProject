@@ -6,10 +6,8 @@ The goal of this project was not only to complete the required features, but to 
 
 ## Live Demo / Local Preview
 
-Run the app locally and open the URL printed by Vite, usually:
-
 ```text
-http://localhost:5173
+https://poke-api-project-kappa.vercel.app/
 ```
 
 If that port is busy, Vite may use another port such as `5174`.
